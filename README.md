@@ -1,3 +1,7 @@
+【新增】Aivilization AI 小镇（Unity）复刻脚手架
+- 文档: aivilization-ai-town-unity/README.md
+- 快速脚本: aivilization-ai-town-unity/scripts/setup.sh 与 aivilization-ai-town-unity/scripts/update.sh
+
 Godot 4 GDScript 入门指南
 
 简介
