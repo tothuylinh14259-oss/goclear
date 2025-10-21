@@ -1,44 +1,22 @@
-# General OS files
+# Godot 4
+.import/
+.godot/
+
+# Export outputs
+export/
+exports/
+
+# Mono/C# artifacts
+.mono/
+*.sln
+*.csproj
+*.mono
+
+# OS junk
 .DS_Store
 Thumbs.db
 
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-
-# Node.js
-node_modules/
-
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
-
-# Environments
-.env
-.env.*
-
-# Build outputs
-build/
-dist/
-out/
-
-# Coverage
-coverage/
-.coverage
-.coverage.*
-
-# Godot typical ignores (safe even if not used yet)
-.godot/
-.import/
-.mono/
-export/
+# Editor backups
+*.tmp
+*.old
+*.bak
